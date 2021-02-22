@@ -5,7 +5,6 @@ reads data from memory `memoryCell` at `position` and returns the value.
 Example:
 ```
 x = read(cell1, 8);
-Compiled example in mlog:
 ```
 Compiled example in mlog:
 ```
