@@ -7,6 +7,7 @@ Example:
 x = read(cell1, 8);
 Compiled example in mlog:
 ```
+```
 read ASSIGNCON cell1 8
 set x ASSIGNCON
 ```
