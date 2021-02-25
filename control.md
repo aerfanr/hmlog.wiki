@@ -4,7 +4,7 @@ Sets `property` of `block` to `Args`
 
 Example:
 ```
-control(shoot, turret1, 5, 10, true)
+control(shoot, turret1, 5, 10, true);
 ```
 Compiled example in mlog:
 ```
